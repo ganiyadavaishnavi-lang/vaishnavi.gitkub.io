@@ -1,2 +1,2 @@
-# vaishnavi.gitkub.io
+# vaishnavi.github.io
 website
